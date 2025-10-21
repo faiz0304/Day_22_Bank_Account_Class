@@ -1,0 +1,54 @@
+-------------------------------
+Running 01_bank_account_class.py
+-------------------------------
+Account No: 456
+Current Balance: Rs.5000
+
+Rs.10 deposited successfully in Account 456
+Rs.30 withdrawn successfully from Account 456
+
+Account No: 456
+Current Balance: Rs.4980
+
+Account No: 569
+Current Balance: Rs.500
+
+Rs.150 deposited successfully in Account 569
+Rs.330 withdrawn successfully from Account 569
+
+Account No: 569
+Current Balance: Rs.320
+
+
+-------------------------------
+Running 02_bank_account_class.py
+-------------------------------
+Account No: 456
+Current Balance: Rs.5000
+
+Rs.10 deposited successfully in Account 456
+Rs.30 withdrawn successfully from Account 456
+
+Account No: 456
+Current Balance: Rs.4980
+
+Account Summary
+Account Number : 456
+Current Balance: Rs.4980
+
+[BankAccount(account_no='456', balance=4980)]
+
+Account No: 569
+Current Balance: Rs.500
+
+Rs.150 deposited successfully in Account 569
+Rs.330 withdrawn successfully from Account 569
+
+Account No: 569
+Current Balance: Rs.320
+
+Account Summary
+Account Number : 569
+Current Balance: Rs.320
+
+[BankAccount(account_no='569', balance=320)]

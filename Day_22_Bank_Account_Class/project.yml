@@ -1,0 +1,29 @@
+
+---
+
+### `project.yml`
+```yaml
+
+project:
+  name: "Bank Account Class (Deposit & Withdraw)"
+  day: 22
+  week: 4
+  author: "Faiz Ur Rehman Ashrafi"
+  series: "Python Mini Projects"
+  goal:
+    - Create Bank Account Class
+    - Implement Deposit and Withdraw Methods
+    - Check Balance with Error Handling
+  concepts:
+    - Object-Oriented Programming
+    - Encapsulation
+    - Dunder Methods (__repr__, __str__)
+    - Input Validation
+  files:
+    - 01_bank_account_class.py
+    - 02_bank_account_class.py
+    - README.md
+    - output.txt
+  difficulty: "Beginner to Intermediate"
+  language: "Python 3"
+  last_updated: "Tue 21 Oct 2025"
